@@ -52,4 +52,4 @@ All notable changes to this project are listed here. Versions follow
 - Plugin packaging: a portable `plugin.json` for the ChatGPT / Codex Plugins
   Directory, `.claude-plugin/` manifests that make this repo its own marketplace, and
   `PRIVACY.md`.
-[Unreleased]: https://github.com/Facta-Dev/beautifulnodejs/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/Facta-Dev/beautifulnodejs/compare/v0.1.1...HEAD
