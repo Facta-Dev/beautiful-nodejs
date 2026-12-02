@@ -1,4 +1,4 @@
-# MEMORY.md — beautifulnodejs
+# MEMORY.md — beautiful-nodejs
 
 Durable operational memory for this repo: decisions, constraints and
 pointers. One fact per line under the right heading; no transcripts, no

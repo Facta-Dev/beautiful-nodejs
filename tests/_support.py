@@ -1,4 +1,4 @@
-"""Shared helpers for the beautifulnodejs test suites."""
+"""Shared helpers for the beautiful-nodejs test suites."""
 
 from __future__ import annotations
 

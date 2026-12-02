@@ -7,8 +7,8 @@
     "name": "Morgan Linton",
     "url": "https://github.com/morganlinton"
   },
-  "homepage": "https://github.com/Facta-Dev/beautifulnodejs",
-  "repository": "https://github.com/Facta-Dev/beautifulnodejs",
+  "homepage": "https://github.com/Facta-Dev/beautiful-nodejs",
+  "repository": "https://github.com/Facta-Dev/beautiful-nodejs",
   "license": "MIT",
   "keywords": [
     "api-design",
@@ -35,9 +35,9 @@
           "Review Node.js code with cited rules",
           "Port code to TypeScript with the same behavior"
         ],
-        "websiteURL": "https://github.com/Facta-Dev/beautifulnodejs",
-        "supportURL": "https://github.com/Facta-Dev/beautifulnodejs/issues",
-        "privacyPolicyURL": "https://github.com/Facta-Dev/beautifulnodejs/blob/main/PRIVACY.md",
+        "websiteURL": "https://github.com/Facta-Dev/beautiful-nodejs",
+        "supportURL": "https://github.com/Facta-Dev/beautiful-nodejs/issues",
+        "privacyPolicyURL": "https://github.com/Facta-Dev/beautiful-nodejs/blob/main/PRIVACY.md",
         "defaultPrompt": [
           "Review this TypeScript service and list what to fix first",
           "Port this Python module to idiomatic TypeScript",

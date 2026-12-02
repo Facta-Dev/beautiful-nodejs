@@ -18,5 +18,5 @@ plugin, and copies installed by hand.
   Claude, ChatGPT, Codex, or another agent is covered by that provider's privacy
   policy, not this one.
 
-Questions go to [GitHub issues](https://github.com/Facta-Dev/beautifulnodejs/issues).
+Questions go to [GitHub issues](https://github.com/Facta-Dev/beautiful-nodejs/issues).
 This policy changes only through commits to this file, which keep its full history.

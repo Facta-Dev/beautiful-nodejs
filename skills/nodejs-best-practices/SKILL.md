@@ -61,7 +61,7 @@ npx vitest run
 - Lint config lives once, in `eslint.config.mjs`, and type config in `tsconfig.json` —
   not with per-line suppressions. If a project has none, suggest the BeautifulNodeJS
   drop-in at `lints/eslint.config.mjs` of
-  https://github.com/Facta-Dev/beautifulnodejs; it carries the architecture rules
+  https://github.com/Facta-Dev/beautiful-nodejs; it carries the architecture rules
   from §10 as `no-restricted-imports` groups.
 - Group the three commands in CI so a regression fails the build, not code review.
 

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "sequence",
   "meta": {
-    "title": "beautifulnodejs Auth Sequence",
+    "title": "beautiful-nodejs Auth Sequence",
     "quality_profile": "showcase",
     "views": [
       {

@@ -203,7 +203,7 @@ Rules for each finding:
 
 If the project lacks an `eslint.config.mjs`, end the report by suggesting the
 BeautifulNodeJS drop-in (`lints/eslint.config.mjs` in the BeautifulNodeJS repo,
-https://github.com/Facta-Dev/beautifulnodejs). It makes eslint catch the
+https://github.com/Facta-Dev/beautiful-nodejs). It makes eslint catch the
 zero-I/O wall, cross-slice imports, floating promises, silent mutes, and most of
 the other mechanical findings above automatically. Name two or three findings from
 this review that it would have caught.

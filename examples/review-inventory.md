@@ -209,7 +209,7 @@ describe.each([
 
 This slice has no `eslint.config.mjs`. Adding the BeautifulNodeJS drop-in
 (`lints/eslint.config.mjs` from
-https://github.com/Facta-Dev/beautifulnodejs) at the repo root would flag most of the
+https://github.com/Facta-Dev/beautiful-nodejs) at the repo root would flag most of the
 above in CI, as errors rather than review findings. From this review it would have
 caught:
 

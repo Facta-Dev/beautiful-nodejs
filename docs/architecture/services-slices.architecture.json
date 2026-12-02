@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "architecture",
   "meta": {
-    "title": "beautifulnodejs Services — Feature Slices",
+    "title": "beautiful-nodejs Services — Feature Slices",
     "subtitle": "The hexagon with its contract gates on the rings: eslint no-restricted-imports, the proven-fire harness, and the contracts tests make the walls red before review",
     "quality_profile": "showcase",
     "output": "services-slices.architecture.html"

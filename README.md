@@ -272,7 +272,7 @@ The [`skills`](https://github.com/vercel-labs/skills) installer supports most ag
 (Node 22.20 or later):
 
 ```bash
-npx skills add Facta-Dev/beautifulnodejs
+npx skills add Facta-Dev/beautiful-nodejs
 ```
 
 Add `-g` to install for your user instead of the current project, or `-a <agent>` to
@@ -283,13 +283,13 @@ pick an agent, such as `-a codex` or `-a cursor`.
 Install it as a plugin so updates arrive with one command:
 
 ```bash
-claude plugin install beautiful-nodejs --marketplace Facta-Dev/beautifulnodejs
+claude plugin install beautiful-nodejs --marketplace Facta-Dev/beautiful-nodejs
 ```
 
 Inside a session, the same thing is:
 
 ```
-/plugin marketplace add Facta-Dev/beautifulnodejs
+/plugin marketplace add Facta-Dev/beautiful-nodejs
 /plugin install beautiful-nodejs@beautiful-nodejs
 ```
 
@@ -297,14 +297,14 @@ This installs all three skills. They appear as
 `/beautiful-nodejs:nodejs-best-practices`, `/beautiful-nodejs:nodejs-review`, and
 `/beautiful-nodejs:nodejs-port`, though you rarely need to call them, since they trigger
 on their own. To try it for one session without installing, clone the repo and run
-`claude --plugin-dir ./beautifulnodejs`.
+`claude --plugin-dir ./beautiful-nodejs`.
 
 ### OpenAI Codex
 
 Install it as a plugin:
 
 ```bash
-codex plugin marketplace add Facta-Dev/beautifulnodejs
+codex plugin marketplace add Facta-Dev/beautiful-nodejs
 codex plugin add beautiful-nodejs@beautiful-nodejs
 ```
 
@@ -317,9 +317,9 @@ works in the ChatGPT desktop app.
 With GitHub CLI 2.90 or later:
 
 ```bash
-gh skill install Facta-Dev/beautifulnodejs nodejs-best-practices
-gh skill install Facta-Dev/beautifulnodejs nodejs-review
-gh skill install Facta-Dev/beautifulnodejs nodejs-port
+gh skill install Facta-Dev/beautiful-nodejs nodejs-best-practices
+gh skill install Facta-Dev/beautiful-nodejs nodejs-review
+gh skill install Facta-Dev/beautiful-nodejs nodejs-port
 ```
 
 This installs into the current project by default. Add `--scope user` to install for
@@ -328,9 +328,9 @@ your user, or `--agent <name>` to install for a different agent.
 ### Gemini CLI
 
 ```bash
-gemini skills install https://github.com/Facta-Dev/beautifulnodejs --path skills/nodejs-best-practices
-gemini skills install https://github.com/Facta-Dev/beautifulnodejs --path skills/nodejs-review
-gemini skills install https://github.com/Facta-Dev/beautifulnodejs --path skills/nodejs-port
+gemini skills install https://github.com/Facta-Dev/beautiful-nodejs --path skills/nodejs-best-practices
+gemini skills install https://github.com/Facta-Dev/beautiful-nodejs --path skills/nodejs-review
+gemini skills install https://github.com/Facta-Dev/beautiful-nodejs --path skills/nodejs-port
 ```
 
 ### Cursor or anything else: copy the folder
@@ -339,9 +339,9 @@ Clone the repo and copy the three skill folders into your agent's skills directo
 Most agents now read the shared `.agents/skills/` location:
 
 ```bash
-git clone https://github.com/Facta-Dev/beautifulnodejs
+git clone https://github.com/Facta-Dev/beautiful-nodejs
 mkdir -p ~/.agents/skills
-cp -R beautifulnodejs/skills/nodejs-* ~/.agents/skills/
+cp -R beautiful-nodejs/skills/nodejs-* ~/.agents/skills/
 ```
 
 | Agent | User directory | Project directory |
@@ -432,7 +432,7 @@ lookups.
 ## Layout
 
 ```
-beautifulnodejs/
+beautiful-nodejs/
 ├── .claude-plugin/
 │   ├── plugin.json         Claude Code plugin manifest
 │   └── marketplace.json    lets this repo act as its own marketplace
@@ -578,19 +578,19 @@ The skill text, the digests, and the checkers in this repository are MIT license
 
 Beautiful Node.js is part of the Beautiful series for the facta playbooks:
 [beautiful-j2ee](https://github.com/Facta-Dev/beautiful-j2ee),
-[beautifulandroid](https://github.com/Facta-Dev/beautifulandroid),
-[beautifulcli](https://github.com/Facta-Dev/beautifulcli),
-[beautifuldevops](https://github.com/Facta-Dev/beautifuldevops),
-[beautifulelectron](https://github.com/Facta-Dev/beautifulelectron),
-[beautifulextension](https://github.com/Facta-Dev/beautifulextension),
-[beautifulgo](https://github.com/Facta-Dev/beautifulgo),
-[beautifulios](https://github.com/Facta-Dev/beautifulios),
-[beautifulmcp](https://github.com/Facta-Dev/beautifulmcp),
-[beautifulpython](https://github.com/Facta-Dev/beautifulpython),
-[beautifulqt](https://github.com/Facta-Dev/beautifulqt),
-[beautifulreact](https://github.com/Facta-Dev/beautifulreact),
-[beautifulreactnative](https://github.com/Facta-Dev/beautifulreactnative),
-[beautifulrust](https://github.com/Facta-Dev/beautifulrust).
+[beautiful-android](https://github.com/Facta-Dev/beautiful-android),
+[beautiful-cli](https://github.com/Facta-Dev/beautiful-cli),
+[beautiful-devops](https://github.com/Facta-Dev/beautiful-devops),
+[beautiful-electron](https://github.com/Facta-Dev/beautiful-electron),
+[beautiful-extension](https://github.com/Facta-Dev/beautiful-extension),
+[beautiful-go](https://github.com/Facta-Dev/beautiful-go),
+[beautiful-ios](https://github.com/Facta-Dev/beautiful-ios),
+[beautiful-mcp](https://github.com/Facta-Dev/beautiful-mcp),
+[beautiful-python](https://github.com/Facta-Dev/beautiful-python),
+[beautiful-qt](https://github.com/Facta-Dev/beautiful-qt),
+[beautiful-react](https://github.com/Facta-Dev/beautiful-react),
+[beautiful-react-native](https://github.com/Facta-Dev/beautiful-react-native),
+[beautiful-rust](https://github.com/Facta-Dev/beautiful-rust).
 
 ## License
 
