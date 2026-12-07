@@ -476,18 +476,24 @@ beautiful-nodejs/
 
 The repository ships eight [Archify](https://github.com/tt-a1i/archify) diagrams under
 [`docs/architecture/`](docs/architecture/README.md), each a standalone HTML page you can
-open, explore and share; the `overview.svg` above is the visual summary.
+open, explore and share, with an SVG export beside it; the `overview.svg` above is the
+visual summary.
 
-| Diagram | What it shows |
-|---|---|
-| [c4-containers](docs/architecture/c4-containers.html) | Clients, ingress, the Fastify API, the outbox worker, Postgres, Redis/BullMQ and the mail vendor |
-| [services-slices](docs/architecture/services-slices.architecture.html) | The hexagon inside the API: feature slices, platform, shared kernel, Drizzle adapters and the ESLint walls |
-| [auth-algorithm](docs/architecture/auth-algorithm.workflow.html) | Signup, code, verify and the password-first gates with JWT and rotating refresh |
-| [outbox-algorithm](docs/architecture/outbox-algorithm.workflow.html) | The state + outbox row in one transaction, the BullMQ relay and the dead-letter path |
-| [auth-sequence](docs/architecture/auth-sequence.sequence.html) | The signup, code-delivery and login chain through the BullMQ outbox worker |
-| [outbox-sequence](docs/architecture/outbox-sequence.sequence.html) | Enqueue, claim, relay, deliver, settle and the janitor purge |
-| [database-dataflow](docs/architecture/database-dataflow.dataflow.html) | Clients → use cases → Postgres → outbox rows → BullMQ → the mail sender |
-| [runtime-lifecycle](docs/architecture/runtime-lifecycle.lifecycle.html) | Config boot, wiring, serve, readyz and the 401/403 and failure endings |
+<p align="center">
+  <img src="docs/architecture/c4-containers.svg"
+       alt="C4 container view of the Node.js template: HTTP, WS and SSE clients flow through ingress into the Fastify API (tsyringe composition root) and its outbox worker, backed by Postgres behind PgBouncer and Redis/BullMQ, with the mail vendor reached through the outbox relay; the CI contract gates (lint harness, examples compiler, contracts tests) frame the bottom edge">
+</p>
+
+| Diagram | SVG | What it shows |
+|---|---|---|
+| [c4-containers](docs/architecture/c4-containers.html) | [svg](docs/architecture/c4-containers.svg) | Clients, ingress, the Fastify API, the outbox worker, Postgres, Redis/BullMQ and the mail vendor |
+| [services-slices](docs/architecture/services-slices.architecture.html) | [svg](docs/architecture/services-slices.architecture.svg) | The hexagon inside the API: feature slices, platform, shared kernel, Drizzle adapters and the ESLint walls |
+| [auth-algorithm](docs/architecture/auth-algorithm.workflow.html) | [svg](docs/architecture/auth-algorithm.workflow.svg) | Signup, code, verify and the password-first gates with JWT and rotating refresh |
+| [outbox-algorithm](docs/architecture/outbox-algorithm.workflow.html) | [svg](docs/architecture/outbox-algorithm.workflow.svg) | The state + outbox row in one transaction, the BullMQ relay and the dead-letter path |
+| [auth-sequence](docs/architecture/auth-sequence.sequence.html) | [svg](docs/architecture/auth-sequence.sequence.svg) | The signup, code-delivery and login chain through the BullMQ outbox worker |
+| [outbox-sequence](docs/architecture/outbox-sequence.sequence.html) | [svg](docs/architecture/outbox-sequence.sequence.svg) | Enqueue, claim, relay, deliver, settle and the janitor purge |
+| [database-dataflow](docs/architecture/database-dataflow.dataflow.html) | [svg](docs/architecture/database-dataflow.dataflow.svg) | Clients → use cases → Postgres → outbox rows → BullMQ → the mail sender |
+| [runtime-lifecycle](docs/architecture/runtime-lifecycle.lifecycle.html) | [svg](docs/architecture/runtime-lifecycle.lifecycle.svg) | Config boot, wiring, serve, readyz and the 401/403 and failure endings |
 
 ## Testing the skills
 
