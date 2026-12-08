@@ -36,10 +36,12 @@ cmd=$(printf '%s' "$input" | sed -n 's/.*"command"[[:space:]]*:[[:space:]]*"\(.*
 has() { printf '%s' "$cmd" | grep -Eq -- "$1"; }
 has_i() { printf '%s' "$cmd" | grep -Eiq -- "$1"; }
 
-# rm with combined -rf/-fr style flags (any single token containing r and f)
-RM_RF='rm[[:space:]]+-[A-Za-z]*([rR][A-Za-z]*f|f[A-Za-z]*[rR])[A-Za-z]*[[:space:]]+'
+# rm with combined -rf/-fr style flags, or separated -r -f / -f -r forms
+RM_RF='rm[[:space:]]+(-[A-Za-z]*([rR][A-Za-z]*f|f[A-Za-z]*[rR])[A-Za-z]*|-[A-Za-z]*[rR][A-Za-z]*[[:space:]]+-[A-Za-z]*f[A-Za-z]*|-[A-Za-z]*f[A-Za-z]*[[:space:]]+-[A-Za-z]*[rR][A-Za-z]*)[[:space:]]+'
 # end-of-token: whitespace, JSON-escaped newline, a quote, ':', or end
 T='([[:space:]]|\\n|"|:|$)'
+# start-of-token: start, whitespace, JSON-escaped newline, a quote, ':', or slash
+S='(^|[[:space:]]|\\n|"|:|/)'
 # optional JSON-escaped quote hugging a quoted target
 Q='(\\")?'
 
@@ -54,7 +56,7 @@ if has "${RM_RF}${Q}"'(/(etc|usr|var|bin|lib|opt|boot|dev|home|root|Users)(/[^[:
 fi
 
 # git push --force / -f to main or master (--force-with-lease is only a warn).
-if has 'git[[:space:]]+push[[:space:]]' && has "(main|master)${T}" \
+if has 'git[[:space:]]+push[[:space:]]' && has "${S}(main|master)${T}" \
    && has "(\\-\\-force${T}|[[:space:]]-f${T})" \
    && ! has '\-\-force-with-lease'; then
   echo "guard-bash: BLOCKED — force-push to main/master violates the append-only history rule." >&2

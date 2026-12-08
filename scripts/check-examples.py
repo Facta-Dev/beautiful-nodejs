@@ -186,6 +186,9 @@ def first_code_line(code: str) -> str:
 
 def imported_modules(code: str) -> List[str]:
     """Module specifiers the fragment imports, in source order."""
+    # Mask comments before matching so a commented-out import is not reported.
+    code = re.sub(r"(?m)^[ \t]*//[^\n]*", "", code)
+    code = re.sub(r"/\*.*?\*/", "", code, flags=re.DOTALL)
     return [name for name in FORBIDDEN_IMPORT_RE.findall(code)]
 
 
@@ -394,7 +397,7 @@ def check_brackets(code: str) -> Optional[str]:
                 escaped = True
             elif ch == quote:
                 quote = None
-            previous, escaped = ch, False
+            previous = ch
             continue
         if previous == "/" and ch == "/":
             line_comment = True

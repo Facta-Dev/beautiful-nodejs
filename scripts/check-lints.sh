@@ -121,6 +121,8 @@ for path in marker_files():
         if not match:
             continue
         line_no = index + 2  # the marker points at the next line
+        while line_no - 1 < len(lines) and MARKER_RE.match(lines[line_no - 1].strip()):
+            line_no += 1  # stacked markers all point at the same next code line
         rules = [rule.strip() for rule in match.group(1).split(",")]
         bucket = expected.setdefault(relative, {}).setdefault(line_no, set())
         bucket.update(rules)

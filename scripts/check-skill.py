@@ -244,8 +244,13 @@ class YamlParser:
                 chunks.append("")
                 self.i += 1
                 continue
-            if self._is_empty(line) and line.lstrip().startswith("#") and content_indent is None:
-                break
+            if content_indent is None and self._is_empty(line):
+                # A comment line before the first content line is not scalar
+                # content; skip it (a dedented line still ends the block).
+                if self._indent(line) <= key_indent:
+                    break
+                self.i += 1
+                continue
             ind = self._indent(line)
             if ind <= key_indent:
                 break
