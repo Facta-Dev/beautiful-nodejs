@@ -50,8 +50,10 @@ Every change to this repository is recorded in
 newest first (see `CLAUDE.md` for the convention). Latest, in one line: the
 sibling registry here was swept to the twenty-one implementations (the DEVOPS
 delivery packs `beautiful-devops-cli`, `beautiful-devops-mobile` and
-`beautiful-devops-extension` joined) and the changelog convention was
-established.
+`beautiful-devops-extension` joined), the changelog convention was
+established, and a `robustness-reviewer` agent joined the backend kit — a
+Facta-Dev customization of the [ei2](https://facta.dev/products/ei2)
+robustness methodology.
 
 ## The playbooks
 
@@ -259,6 +261,11 @@ This repo carries the `nodejs` kit plane from
 [`ai-coding-playbook`](https://github.com/Facta-Dev/ai-coding-playbook):
 `.claude/agents`, `.claude/skills`, `.claude/commands`, and the
 `model-routing:ollama` block in `CLAUDE.md`.
+
+Some agents in this pack are Facta-Dev customizations of ei2 methodology
+agents (https://facta.dev/products/ei2), used under their MIT license; the
+provenance row naming the source package and what the customization kept
+lives in [CREDITS.md](CREDITS.md).
 
 Verify or repair the wiring from the playbook checkout:
 

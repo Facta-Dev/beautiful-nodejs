@@ -20,6 +20,14 @@ All notable changes to this project are listed here. Versions follow
   front matter already carries the `focus: trace` enum the installed CLI accepts,
   so no grader files changed here.
 - Established the changelog convention: every change to this repository ships a dated entry here in the same change; README.md carries the synthesis and link.
+- Added the `robustness-reviewer` agent to the backend kit
+  (`.claude/agents/backend/robustness-reviewer.md`): review diffs for bounded,
+  observable, recoverable failure handling — timeouts, capped backoff,
+  `SKIP LOCKED` idempotency, fallback and dead-letter paths, fail-closed config —
+  with severity-ranked findings at `file:line` and the smallest fix per finding.
+  Adapted from the ei2 `aap-robustness` methodology
+  ([Facta-Dev customization](CREDITS.md),
+  [https://facta.dev/products/ei2](https://facta.dev/products/ei2), MIT).
 
 ## [Unreleased]
 
