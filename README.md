@@ -43,6 +43,16 @@ Where the sources disagree, the skill picks a side and says why.
        alt="Architecture overview: HTTP, WS and SSE clients flow inward through the composition root (src/bin/* with tsyringe), into feature slices, the consumer-defined ports they consume, and the I/O-free domain, with eslint no-restricted-imports gates on every boundary; adapters for Drizzle, pg and BullMQ sit beneath the slices; CI gates at the bottom">
 </p>
 
+### Changelog
+
+Every change to this repository is recorded in
+[CHANGELOG.md](CHANGELOG.md) — Keep a Changelog format, dated entries,
+newest first (see `CLAUDE.md` for the convention). Latest, in one line: the
+sibling registry here was swept to the twenty-one implementations (the DEVOPS
+delivery packs `beautiful-devops-cli`, `beautiful-devops-mobile` and
+`beautiful-devops-extension` joined) and the changelog convention was
+established.
+
 ## The playbooks
 
 These skills are the runnable, machine-checked enforcement of the

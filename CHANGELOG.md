@@ -4,6 +4,23 @@ All notable changes to this project are listed here. Versions follow
 [Semantic Versioning](https://semver.org/), and the version lives in
 `.claude-plugin/plugin.json`.
 
+## 2026-12-14
+
+### Changed
+
+- The sibling registry sweep: the README's Siblings section now counts and lists
+  the three DEVOPS delivery packs
+  ([beautiful-devops-cli](https://github.com/Facta-Dev/beautiful-devops-cli),
+  [beautiful-devops-mobile](https://github.com/Facta-Dev/beautiful-devops-mobile) and
+  [beautiful-devops-extension](https://github.com/Facta-Dev/beautiful-devops-extension)),
+  so the series reads twenty-one implementations of
+  [ai-coding-playbook](https://github.com/Facta-Dev/ai-coding-playbook) in place of
+  eighteen, after the DEVOPS delivery series shipped its matching companion packs in
+  the playbook set. The same sweep confirmed this repository's eval-runner grader
+  front matter already carries the `focus: trace` enum the installed CLI accepts,
+  so no grader files changed here.
+- Established the changelog convention: every change to this repository ships a dated entry here in the same change; README.md carries the synthesis and link.
+
 ## [Unreleased]
 
 - Added an Open Code Review (`ocr`) pre-pass to the `review` skill: `ocr delegate preview|rule` selects the reviewable files and seeds the rule set, and a native `ocr review --model <tier>` pass can fold its line-level findings into the verdict.
