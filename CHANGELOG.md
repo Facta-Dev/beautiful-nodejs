@@ -31,6 +31,11 @@ All notable changes to this project are listed here. Versions follow
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-14
+
+Released with this date's content: see the details below.
+
+
 - Added an Open Code Review (`ocr`) pre-pass to the `review` skill: `ocr delegate preview|rule` selects the reviewable files and seeds the rule set, and a native `ocr review --model <tier>` pass can fold its line-level findings into the verdict.
 - Added [`beautiful-devops`](https://github.com/Facta-Dev/beautiful-devops) as the fifteenth implementation; the series now reads fifteen implementations in the README and routing rule. The kit count stays thirteen.
 
@@ -84,4 +89,5 @@ All notable changes to this project are listed here. Versions follow
 - Plugin packaging: a portable `plugin.json` for the ChatGPT / Codex Plugins
   Directory, `.claude-plugin/` manifests that make this repo its own marketplace, and
   `PRIVACY.md`.
-[Unreleased]: https://github.com/Facta-Dev/beautiful-nodejs/compare/v0.1.1...HEAD
+[Unreleased]: https://github.com/Facta-Dev/beautiful-nodejs/compare/v0.1.2...HEAD
+[0.1.2]: https://github.com/Facta-Dev/beautiful-nodejs/compare/v0.1.1...v0.1.2
